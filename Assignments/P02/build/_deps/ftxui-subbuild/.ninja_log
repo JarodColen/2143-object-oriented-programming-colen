@@ -1,0 +1,21 @@
+# ninja log v7
+1	35	8179504153170082	ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-mkdir	aa819ffd39ec9b57
+1	35	8179504153170082	C:/Users/jarod/Documents/College/2026/CMPS 2143/JarodColen - Github/2143-object-oriented-programming-colen/Assignments/P02/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-mkdir	aa819ffd39ec9b57
+35	1171	8179504164530346	ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-download	bd85e0cbfaf1ec19
+35	1171	8179504164530346	C:/Users/jarod/Documents/College/2026/CMPS 2143/JarodColen - Github/2143-object-oriented-programming-colen/Assignments/P02/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-download	bd85e0cbfaf1ec19
+1172	1216	8179504164968883	ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-update	1ca2f849479e318b
+1172	1216	8179504164968883	C:/Users/jarod/Documents/College/2026/CMPS 2143/JarodColen - Github/2143-object-oriented-programming-colen/Assignments/P02/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-update	1ca2f849479e318b
+1216	1250	8179504165317716	ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-patch	d722260f306e01d0
+1216	1250	8179504165317716	C:/Users/jarod/Documents/College/2026/CMPS 2143/JarodColen - Github/2143-object-oriented-programming-colen/Assignments/P02/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-patch	d722260f306e01d0
+1250	1283	8179504165646616	ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-configure	d887fa38f86ed022
+1250	1283	8179504165646616	C:/Users/jarod/Documents/College/2026/CMPS 2143/JarodColen - Github/2143-object-oriented-programming-colen/Assignments/P02/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-configure	d887fa38f86ed022
+1283	1316	8179504165975515	ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-build	a69c71774b8dd818
+1283	1316	8179504165975515	C:/Users/jarod/Documents/College/2026/CMPS 2143/JarodColen - Github/2143-object-oriented-programming-colen/Assignments/P02/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-build	a69c71774b8dd818
+1316	1348	8179504166294488	ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-install	cbd99cbd41507ded
+1316	1348	8179504166294488	C:/Users/jarod/Documents/College/2026/CMPS 2143/JarodColen - Github/2143-object-oriented-programming-colen/Assignments/P02/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-install	cbd99cbd41507ded
+1348	1379	8179504166603419	ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-test	43f56ae7da531901
+1348	1379	8179504166603419	C:/Users/jarod/Documents/College/2026/CMPS 2143/JarodColen - Github/2143-object-oriented-programming-colen/Assignments/P02/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-test	43f56ae7da531901
+1379	1422	8179504167031981	CMakeFiles/ftxui-populate-complete	6bd4f637e975ecce
+1379	1422	8179504167031981	ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-done	6bd4f637e975ecce
+1379	1422	8179504167031981	C:/Users/jarod/Documents/College/2026/CMPS 2143/JarodColen - Github/2143-object-oriented-programming-colen/Assignments/P02/build/_deps/ftxui-subbuild/CMakeFiles/ftxui-populate-complete	6bd4f637e975ecce
+1379	1422	8179504167031981	C:/Users/jarod/Documents/College/2026/CMPS 2143/JarodColen - Github/2143-object-oriented-programming-colen/Assignments/P02/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-done	6bd4f637e975ecce
